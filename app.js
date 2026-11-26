@@ -51,7 +51,7 @@ const data = {
         ],
         experiencia: [
             { cargo: "Técnico Asesor de Sistemas", fecha: "2026", empresa: "CertiMedic S.A.S.", detalle: "Asesoría en sistemas de información, mantenimiento preventivo y correctivo de equipos, redes y telecomunicaciones. Desarrollo de sistemas de gestión y soporte técnico general." },
-            { cargo: "Ingeniero de Sistemas & Desarrollador de Software", fecha: "2025 - Presente", empresa: "Freelance", detalle: "Diseño y desarrollo de plataformas web y software a medida («Turnero», «INGECOSMOS», POS web e integración de laboratorio clínico). Gestión de servidores, redes y bases de datos relacionales." },
+            { cargo: "Ingeniero de Sistemas & Desarrollador de Software", fecha: "2025 - Presente", empresa: "Freelance", detalle: "Diseño y desarrollo de plataformas web y SaaS a medida («Vitrinzo», «Turnero», «INGECOSMOS», POS web e integración de laboratorio clínico). Arquitectura serverless edge, servidores, redes y bases de datos relacionales." },
             { cargo: "Coordinador de Sistemas y Gestión de Información", fecha: "2025", empresa: "Asociación Los Lomeñitos", detalle: "Administración y reporte en plataformas misionales (Cuéntame). Garantía de seguridad de la información. Soporte técnico y transformación digital de la operación." },
             { cargo: "Coordinador de Mantenimiento y Sistemas", fecha: "2022 - 2024", empresa: "SSO - CRC Servicios de Salud Ocupacional S.A.S.", detalle: "A cargo de toda la infraestructura tecnológica de la IPS: servidores, redes, equipos médicos y de cómputo. Desarrollé y mantuve el sitio web institucional durante 2 años de forma continua." },
             { cargo: "Técnico Correctivo", fecha: "2022", empresa: "E&C Ingenieros S.A.S.", detalle: "Mantenimiento correctivo y preventivo de equipos de cómputo, redes y telecomunicaciones. Soporte técnico de primer y segundo nivel." },
@@ -85,6 +85,9 @@ const data = {
             { nombre: "Windows",    icono: "fa-brands fa-windows",    color: "#0078d4" },
             { nombre: "Java",       icono: "fa-brands fa-java",       color: "#21759b" },
             { nombre: "Android",    icono: "fa-brands fa-android",    color: "#3ddc84" },
+            { nombre: "TypeScript", icono: "fa-solid fa-code",        color: "#3178c6" },
+            { nombre: "Tailwind CSS", icono: "fa-solid fa-wind",      color: "#38bdf8" },
+            { nombre: "Cloudflare", icono: "fa-brands fa-cloudflare", color: "#f38020" },
             
         ]
     },
@@ -92,20 +95,21 @@ const data = {
     portafolio: [
         {
             id: 1,
-            titulo: "INGECOSMOS — Sistema de Gestión Integral para Taller Automotriz",
-            imagen_principal: "img/portafolio/ingecosmos/ingecosmos-crear-ot.png",
+            titulo: "Vitrinzo — Plataforma SaaS Multi-Tienda de E-Commerce & POS",
+            imagen_principal: "img/portafolio/vitrinzo/vitrinzo-demo.png",
             imagenes_extra: [
-                "img/portafolio/ingecosmos/ingecosmos-cotizacion.png",
-                "img/portafolio/ingecosmos/ingecosmos-almacen.png",
-                "img/portafolio/ingecosmos/ingecosmos-catalogo.png"
+                "img/portafolio/vitrinzo/vitrinzo-producto.png",
+                "img/portafolio/vitrinzo/vitrinzo-admin.png",
+                "img/portafolio/vitrinzo/vitrinzo-finanzas.png"
             ],
             videos: [],
-            descripcion: "Plataforma web integral para la digitalización y control operativo de talleres automotrices de gran envergadura (Latonería, Pintura y Mecánica). Diseñada bajo filosofía Mobile-First para operarios y técnicos en patio, y un completo panel de mando para coordinadores y administradores. Gestiona el ciclo de vida completo de Órdenes de Trabajo (OT). Incorpora Torre de Control en vivo con semáforos de cumplimiento, cotizador automatizado, almacén e inventario de repuestos con trazabilidad por OT, liquidación de mano de obra por técnico, panel de alertas tempranas, dashboard de producción con Chart.js y generación de documentos oficiales en PDF.",
-            resultado: "Reemplazo total de planillas manuales de Excel: control en tiempo real de OTs, reducción del 65% en tiempos de liquidación de técnicos y auditoría integral de repuestos.",
-            tecnologias: ["Laravel 11", "PHP 8.2", "MySQL 8", "Bootstrap 5", "Chart.js", "DomPDF", "Mobile First", "Git"],
-            categoria: "Fullstack / Enterprise ERP",
-            fecha: "2026 - Presente",
-            url: "#"
+            descripcion: "Plataforma SaaS multi-tenant de comercio electrónico y punto de venta (POS). Permite a comercios operar su vitrina digital con subdominio propio, catálogo móvil interactivo, variantes de producto, inventario de 3 estados (limitado, ilimitado y agotado) con descuento atómico, checkout verificado directo a WhatsApp con 0% de comisiones, Mini-CRM de clientes, Kardex auditado, compras a proveedores, gastos operativos y cálculo de margen de ganancia neta real.",
+            resultado: "En producción (vitrinzo.com): aislamiento multi-tenant estricto, 0% de comisiones por venta, PWA instalable y 27 suites con 267 pruebas automatizadas aprobadas al 100%.",
+            tecnologias: ["TypeScript", "Hono", "Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "Tailwind CSS v4", "Vite", "PWA", "Vitest"],
+            categoria: "Fullstack / SaaS Multi-Tenant",
+            fecha: "Noviembre 2026 - Presente",
+            url: "https://vitrinzo.com",
+            demo_url: "https://demo.vitrinzo.com"
         },
         {
             id: 2,
@@ -128,9 +132,26 @@ const data = {
             url: "turnero/presentacion-ventas.html",
             pdf_url: "turnero/Turnero-presentacion.pdf"
         },
-        
         {
             id: 3,
+            titulo: "INGECOSMOS — Sistema de Gestión Integral para Taller Automotriz",
+            imagen_principal: "img/portafolio/ingecosmos/ingecosmos-crear-ot.png",
+            imagenes_extra: [
+                "img/portafolio/ingecosmos/ingecosmos-cotizacion.png",
+                "img/portafolio/ingecosmos/ingecosmos-almacen.png",
+                "img/portafolio/ingecosmos/ingecosmos-catalogo.png"
+            ],
+            videos: [],
+            descripcion: "Plataforma web integral para la digitalización y control operativo de talleres automotrices de gran envergadura (Latonería, Pintura y Mecánica). Diseñada bajo filosofía Mobile-First para operarios y técnicos en patio, y un completo panel de mando para coordinadores y administradores. Gestiona el ciclo de vida completo de Órdenes de Trabajo (OT). Incorpora Torre de Control en vivo con semáforos de cumplimiento, cotizador automatizado, almacén e inventario de repuestos con trazabilidad por OT, liquidación de mano de obra por técnico, panel de alertas tempranas, dashboard de producción con Chart.js y generación de documentos oficiales en PDF.",
+            resultado: "Reemplazo total de planillas manuales de Excel: control en tiempo real de OTs, reducción del 65% en tiempos de liquidación de técnicos y auditoría integral de repuestos.",
+            tecnologias: ["Laravel 11", "PHP 8.2", "MySQL 8", "Bootstrap 5", "Chart.js", "DomPDF", "Mobile First", "Git"],
+            categoria: "Fullstack / Enterprise ERP",
+            fecha: "2026 - Presente",
+            url: "#"
+        },
+        
+        {
+            id: 4,
             titulo: "Software de Integración para Equipos de Laboratorio Clínico",
             imagen_principal: "img/portafolio/lis/lis-1.png",
             imagenes_extra: [],
@@ -143,7 +164,7 @@ const data = {
             url: "https://www.youtube.com/watch?v=1PVWIR_-WIk"
         },
         {
-            id: 4,
+            id: 5,
             titulo: "Aplicación Web para Gestión de ventas e inventario — PerfumesApp",
             imagen_principal: "img/portafolio/perfumesapp/perfumesapp-1.webp",
             imagenes_extra: ["img/portafolio/perfumesapp/perfumesapp-2.png", "img/portafolio/perfumesapp/perfumesapp-3.png", "img/portafolio/perfumesapp/perfumesapp-4.png"],
@@ -155,7 +176,7 @@ const data = {
             url: "https://instagram.com/asariaperfumes"
         },
         {
-            id: 5,
+            id: 6,
             titulo: "POS Web — Laspizzas",
             imagen_principal: "img/portafolio/laspizzas/laspizzas-1.webp",
             imagenes_extra: ["img/portafolio/laspizzas/laspizzas-2.png", "img/portafolio/laspizzas/laspizzas-3.png", "img/portafolio/laspizzas/laspizzas-4.png"],
@@ -167,7 +188,7 @@ const data = {
             url: "https://laspizzas.migzam.com/"
         },
         {
-            id: 6,
+            id: 7,
             titulo: "Sistema de Gestión para Taller Automotriz",
             imagen_principal: "img/portafolio/talleres/taller-1.png",
             imagenes_extra: ["img/portafolio/talleres/taller-2.png", "img/portafolio/talleres/taller-3.png", "img/portafolio/talleres/taller-4.png"],
@@ -180,7 +201,7 @@ const data = {
         
         },
         {
-            id: 7,
+            id: 8,
             titulo: "Sitio Web Institucional — SSO Salud Ocupacional",
             imagen_principal: "img/portafolio/sso/sso-1.jpg",
             imagenes_extra: ["img/portafolio/sso/sso-2.jpg", "img/portafolio/sso/sso-3.jpg"],
@@ -192,7 +213,7 @@ const data = {
             url: "https://ssobq.com"
         },
         {
-            id: 8,
+            id: 9,
             titulo: "Sistema de Gestion de tarifas y servicios para IPS",
             imagen_principal: "img/portafolio/proovedoresIPS/tarifas-1.png",
             imagenes_extra: ["img/portafolio/proovedoresIPS/tarifas-2.png", "img/portafolio/proovedoresIPS/tarifas-3.png", "img/portafolio/proovedoresIPS/tarifas-4.png"],
@@ -204,7 +225,7 @@ const data = {
             url: "#"
         },
         {
-            id: 9,
+            id: 10,
             titulo: "Sistema de Gestión para Taller de reboninado - Robinar",
             imagen_principal: "img/portafolio/taller-1/taller-1.png",
             imagenes_extra: ["img/portafolio/taller-1/taller-2.png", "img/portafolio/taller-1/taller-3.png", "img/portafolio/taller-1/taller-4.png"],
@@ -217,7 +238,7 @@ const data = {
         },
         
         {
-            id: 10,
+            id: 11,
             titulo: "Rediseño e Implementación de Infraestructura de Redes",
             imagen_principal: "img/portafolio/red/red-1.webp",
             imagenes_extra: ["img/portafolio/red/red-1.jpg", "img/portafolio/red/red-2.jpg", "img/portafolio/red/red-3.jpg"],
@@ -760,8 +781,14 @@ function abrirModal(id) {
                 <i class="fa-solid fa-file-pdf"></i> Descargar PDF
             </a>`;
     }
+    if (proyecto.demo_url) {
+        botonesAccion += `
+            <a href="${proyecto.demo_url}" target="_blank" class="btn-outline" style="text-decoration:none;">
+                <i class="fa-solid fa-store"></i> Probar Demo en vivo
+            </a>`;
+    }
     if (proyecto.url && proyecto.url !== '#') {
-        const btnTexto = proyecto.id === 1 ? 'Ver Manual de Usuario' : 'Ver Proyecto en vivo';
+        const btnTexto = proyecto.url_label || 'Ver Proyecto en vivo';
         botonesAccion += `
             <a href="${proyecto.url}" target="_blank" class="btn-primary" style="text-decoration:none;">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i> ${btnTexto}
