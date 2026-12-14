@@ -1,5 +1,5 @@
 const data = {
-    menu: ["Inicio", "Sobre mi", "Educación", "Habilidades", "Portafolio", "Servicios", "Contacto"],
+    menu: ["Inicio", "Sobre mí", "Educación", "Habilidades", "Portafolio", "Servicios", "Contacto"],
     iconosMenu: [
         "fa-solid fa-house",
         "fa-regular fa-user",
@@ -7,7 +7,6 @@ const data = {
         "fa-solid fa-user-check",
         "fa-solid fa-book-open",
         "fa-solid fa-server",
-        "fa-solid fa-star",
         "fa-regular fa-envelope"
     ],
 
@@ -16,19 +15,20 @@ const data = {
     inicio: {
         saludo: "Hola, soy",
         nombre: "Miguel Zambrano",
-        roles: ["Ingeniero de Sistemas", "Desarrollador", "Diseñador UI/UX", "Freelancer", "Fotógrafo"],
-        descripcion: "Convierto ideas y problemas reales en software funcional, interfaces limpias y soluciones tecnológicas que generan impacto. +6 años de experiencia en desarrollo, infraestructura y automatización.",
+        roles: ["Ingeniero de Sistemas", "Desarrollador Full Stack", "Arquitecto SaaS & Web", "Diseñador UI/UX"],
+        descripcion: "Convierto ideas y problemas reales en software funcional, plataformas SaaS, interfaces limpias y soluciones tecnológicas que generan impacto. +6 años de experiencia en desarrollo, infraestructura y automatización.",
     },
 
     sobreMi: {
-        foto: "img/foto-perfil.png",
+        foto: "img/foto-perfil.webp",
         tagline: "Construyo tecnología que trabaja para ti, no al revés.",
         bio: "Soy Ingeniero de Sistemas con más de 6 años de experiencia trabajando en el ciclo completo de proyectos tecnológicos: desde el análisis de requerimientos hasta el despliegue en producción. He colaborado con IPS, talleres y empresas de servicios para modernizar sus operaciones a través del software.",
         bio2: "Mi diferencial es que entiendo tanto el código como el negocio. No solo construyo lo que me pides; te ayudo a entender qué necesitas realmente y cómo la tecnología puede ahorrarle dinero y tiempo a tu empresa.",
         sitioWeb: "www.migzam.com",
         correo: "miguel@migzam.com",
         celular: "+57 302 8414 636",
-        profesion: "Ingeniero de Sistemas / Desarrollador",
+        ubicacion: "Colombia (Barranquilla / Antioquia · Remoto)",
+        profesion: "Ingeniero de Sistemas / Desarrollador Full Stack",
         stats: [
             { valor: "6+", label: "Años de experiencia" },
             { valor: "10+", label: "Proyectos entregados" },
@@ -95,12 +95,13 @@ const data = {
     portafolio: [
         {
             id: 1,
+            filtro: "saas",
             titulo: "Vitrinzo — Plataforma SaaS Multi-Tienda de E-Commerce & POS",
-            imagen_principal: "img/portafolio/vitrinzo/vitrinzo-demo.png",
+            imagen_principal: "img/portafolio/vitrinzo/vitrinzo-demo.webp",
             imagenes_extra: [
-                "img/portafolio/vitrinzo/vitrinzo-producto.png",
-                "img/portafolio/vitrinzo/vitrinzo-admin.png",
-                "img/portafolio/vitrinzo/vitrinzo-finanzas.png"
+                "img/portafolio/vitrinzo/vitrinzo-producto.webp",
+                "img/portafolio/vitrinzo/vitrinzo-admin.webp",
+                "img/portafolio/vitrinzo/vitrinzo-finanzas.webp"
             ],
             videos: [],
             descripcion: "Plataforma SaaS multi-tenant de comercio electrónico y punto de venta (POS). Permite a comercios operar su vitrina digital con subdominio propio, catálogo móvil interactivo, variantes de producto, inventario de 3 estados (limitado, ilimitado y agotado) con descuento atómico, checkout verificado directo a WhatsApp con 0% de comisiones, Mini-CRM de clientes, Kardex auditado, compras a proveedores, gastos operativos y cálculo de margen de ganancia neta real.",
@@ -113,15 +114,16 @@ const data = {
         },
         {
             id: 2,
+            filtro: "salud",
             titulo: "Turnero — Sistema de Gestión de Turnos y Llamado en Sala para IPS",
-            imagen_principal: "img/portafolio/turnero/turnero-menu.png",
+            imagen_principal: "img/portafolio/turnero/turnero-menu.webp",
             imagenes_extra: [
-                "img/portafolio/turnero/turnero-display.png",
-                "img/portafolio/turnero/turnero-recepcion.png",
-                "img/portafolio/turnero/turnero-admisiones.png",
-                "img/portafolio/turnero/turnero-profesional.png",
-                "img/portafolio/turnero/turnero-admin-dashboard.png",
-                "img/portafolio/turnero/turnero-admin-reportes.png"
+                "img/portafolio/turnero/turnero-display.webp",
+                "img/portafolio/turnero/turnero-recepcion.webp",
+                "img/portafolio/turnero/turnero-admisiones.webp",
+                "img/portafolio/turnero/turnero-profesional.webp",
+                "img/portafolio/turnero/turnero-admin-dashboard.webp",
+                "img/portafolio/turnero/turnero-admin-reportes.webp"
             ],
             videos: [],
             descripcion: "Sistema integral en tiempo real para la gestión y llamado de pacientes en salas de espera de Instituciones Prestadoras de Salud (IPS). Conecta 5 módulos operativos sincronizados por WebSockets: Recepción (escaneo de código de barras de cédula y registro automático de llegada), Admisiones (llamado asistido e ingreso enlazado al software clínico), Consultorio Profesional (gestión de llamado y control de tiempos por consultorio), Pantalla TV (anuncio audiovisual en sala con voz sintetizada TTS) y Administración (tablero en vivo y métricas de tiempos T1 a T5). Ofrece doble modalidad de integración: conexión directa vía API REST con cualquier sistema de historia clínica / ERP (HIS) y extensión de navegador no invasiva para Biofile sin modificar credenciales ni bases de datos, operando con alta disponibilidad sobre la red local.",
@@ -134,12 +136,13 @@ const data = {
         },
         {
             id: 3,
+            filtro: "erp",
             titulo: "INGECOSMOS — Sistema de Gestión Integral para Taller Automotriz",
-            imagen_principal: "img/portafolio/ingecosmos/ingecosmos-crear-ot.png",
+            imagen_principal: "img/portafolio/ingecosmos/ingecosmos-crear-ot.webp",
             imagenes_extra: [
-                "img/portafolio/ingecosmos/ingecosmos-cotizacion.png",
-                "img/portafolio/ingecosmos/ingecosmos-almacen.png",
-                "img/portafolio/ingecosmos/ingecosmos-catalogo.png"
+                "img/portafolio/ingecosmos/ingecosmos-cotizacion.webp",
+                "img/portafolio/ingecosmos/ingecosmos-almacen.webp",
+                "img/portafolio/ingecosmos/ingecosmos-catalogo.webp"
             ],
             videos: [],
             descripcion: "Plataforma web integral para la digitalización y control operativo de talleres automotrices de gran envergadura (Latonería, Pintura y Mecánica). Diseñada bajo filosofía Mobile-First para operarios y técnicos en patio, y un completo panel de mando para coordinadores y administradores. Gestiona el ciclo de vida completo de Órdenes de Trabajo (OT). Incorpora Torre de Control en vivo con semáforos de cumplimiento, cotizador automatizado, almacén e inventario de repuestos con trazabilidad por OT, liquidación de mano de obra por técnico, panel de alertas tempranas, dashboard de producción con Chart.js y generación de documentos oficiales en PDF.",
@@ -149,11 +152,11 @@ const data = {
             fecha: "2026 - Presente",
             url: "#"
         },
-        
         {
             id: 4,
+            filtro: "salud",
             titulo: "Software de Integración para Equipos de Laboratorio Clínico",
-            imagen_principal: "img/portafolio/lis/lis-1.png",
+            imagen_principal: "img/portafolio/lis/lis-1.webp",
             imagenes_extra: [],
             videos: ["1PVWIR_-WIk","uIrZAx988PI", "XmQI_-Ny4ao"],
             descripcion: "Sistema a medida para la extracción y procesamiento automático de datos desde equipos de laboratorio clínico (URIT 3010 y Mindray BA-88A). Eliminó el registro manual de resultados.",
@@ -165,10 +168,11 @@ const data = {
         },
         {
             id: 5,
-            titulo: "Aplicación Web para Gestión de ventas e inventario — PerfumesApp",
+            filtro: "saas",
+            titulo: "Aplicación Web para Gestión de Ventas e Inventario — PerfumesApp",
             imagen_principal: "img/portafolio/perfumesapp/perfumesapp-1.webp",
-            imagenes_extra: ["img/portafolio/perfumesapp/perfumesapp-2.png", "img/portafolio/perfumesapp/perfumesapp-3.png", "img/portafolio/perfumesapp/perfumesapp-4.png"],
-            descripcion: "Aplicación web para la gestión de ventas e inventario de una perfumería - Asaria Perfumeria. Permite registrar las ventas en línea y a los administradores gestionar el inventario en tiempo real, con alertas de stock bajo y reportes de ventas.",
+            imagenes_extra: ["img/portafolio/perfumesapp/perfumesapp-2.webp", "img/portafolio/perfumesapp/perfumesapp-3.webp", "img/portafolio/perfumesapp/perfumesapp-4.webp"],
+            descripcion: "Aplicación web para la gestión de ventas e inventario de Asaria Perfumería. Permite registrar las ventas en línea y a los administradores gestionar el inventario en tiempo real, con alertas de stock bajo y reportes de ventas.",
             resultado: "Aumento del 30% en la eficiencia de gestión de ventas e inventario y reducción del 20% en errores de procesamiento.",
             tecnologias: ["JavaScript", "PHP", "MySQL", "HTML5", "CSS3"],
             categoria: "Web App / UI Design",
@@ -177,10 +181,11 @@ const data = {
         },
         {
             id: 6,
+            filtro: "saas",
             titulo: "POS Web — Laspizzas",
             imagen_principal: "img/portafolio/laspizzas/laspizzas-1.webp",
-            imagenes_extra: ["img/portafolio/laspizzas/laspizzas-2.png", "img/portafolio/laspizzas/laspizzas-3.png", "img/portafolio/laspizzas/laspizzas-4.png"],
-            descripcion: "Punto de Venta web optimizado para operación desde dispositivos móviles. Permite registrar pedidos, controlar el inventario de ingredientes. Diseñado para una pizzería local, facilitando la operación sin necesidad de hardware especializado.",
+            imagenes_extra: ["img/portafolio/laspizzas/laspizzas-2.webp", "img/portafolio/laspizzas/laspizzas-3.webp", "img/portafolio/laspizzas/laspizzas-4.webp"],
+            descripcion: "Punto de Venta web optimizado para operación desde dispositivos móviles. Permite registrar pedidos y controlar el inventario de ingredientes. Diseñado para una pizzería local, facilitando la operación sin necesidad de hardware especializado.",
             resultado: "Operación de caja 100% desde el celular, sin computador ni caja registradora.",
             tecnologias: ["JavaScript", "PHP", "MySQL", "CSS3"],
             categoria: "Web App / UI Móvil",
@@ -189,22 +194,23 @@ const data = {
         },
         {
             id: 7,
+            filtro: "erp",
             titulo: "Sistema de Gestión para Taller Automotriz",
-            imagen_principal: "img/portafolio/talleres/taller-1.png",
-            imagenes_extra: ["img/portafolio/talleres/taller-2.png", "img/portafolio/talleres/taller-3.png", "img/portafolio/talleres/taller-4.png"],
-            descripcion: "Sistema web para la gestión integral de un taller mecánico local. Permite registrar clientes, facturación y control de inventario de repuestos, gestion de cartera, control de ingresos y egresos, informe de ventas. etc.",
+            imagen_principal: "img/portafolio/talleres/taller-1.webp",
+            imagenes_extra: ["img/portafolio/talleres/taller-2.webp", "img/portafolio/talleres/taller-3.webp", "img/portafolio/talleres/taller-4.webp"],
+            descripcion: "Sistema web para la gestión integral de un taller mecánico local. Permite registrar clientes, facturación, control de inventario de repuestos, gestión de cartera, control de ingresos y egresos e informes de ventas.",
             resultado: "Reducción del 60% en el tiempo de gestión administrativa y mejora en el control de inventarios y finanzas del taller.",
             tecnologias: ["JavaScript", "PHP", "MySQL", "HTML5", "CSS3"],
             categoria: "Web App / UI Design",
             fecha: "2026 - Presente",
             url: "https://www.youtube.com/watch?v=7yZxPC-Lvp4"
-        
         },
         {
             id: 8,
+            filtro: "salud",
             titulo: "Sitio Web Institucional — SSO Salud Ocupacional",
-            imagen_principal: "img/portafolio/sso/sso-1.jpg",
-            imagenes_extra: ["img/portafolio/sso/sso-2.jpg", "img/portafolio/sso/sso-3.jpg"],
+            imagen_principal: "img/portafolio/sso/sso-1.webp",
+            imagenes_extra: ["img/portafolio/sso/sso-2.webp", "img/portafolio/sso/sso-3.webp"],
             descripcion: "Diseño, desarrollo e implementación del sitio web oficial de la IPS SSO. El sitio lleva activo más de 5 años con actualizaciones continuas, mejorando la imagen digital de la empresa y reduciendo las consultas informales por canales como WhatsApp.",
             resultado: "5 años activo en producción con mantenimiento continuo y presencia digital consolidada.",
             tecnologias: ["HTML5", "CSS3", "JavaScript", "PHP"],
@@ -214,10 +220,11 @@ const data = {
         },
         {
             id: 9,
-            titulo: "Sistema de Gestion de tarifas y servicios para IPS",
-            imagen_principal: "img/portafolio/proovedoresIPS/tarifas-1.png",
-            imagenes_extra: ["img/portafolio/proovedoresIPS/tarifas-2.png", "img/portafolio/proovedoresIPS/tarifas-3.png", "img/portafolio/proovedoresIPS/tarifas-4.png"],
-            descripcion: "Sistema web diseñada para gestionar y generar cotizaciones de servicios médicos de diferences IPS conn el fin de llevar control de las tarifas que ofrecen año a año y comparar con otras IPS en la misma ciudad.",
+            filtro: "salud",
+            titulo: "Sistema de Gestión de Tarifas y Servicios para IPS",
+            imagen_principal: "img/portafolio/proovedoresIPS/tarifas-1.webp",
+            imagenes_extra: ["img/portafolio/proovedoresIPS/tarifas-2.webp", "img/portafolio/proovedoresIPS/tarifas-3.webp", "img/portafolio/proovedoresIPS/tarifas-4.webp"],
+            descripcion: "Sistema web diseñado para gestionar y generar cotizaciones de servicios médicos de diferentes IPS, con el fin de llevar control de las tarifas año a año y compararlas frente a otras IPS en la misma ciudad.",
             resultado: "Mejora en la eficiencia de la gestión de tarifas y servicios, con ahorro de costos operativos y mejor control de la información.",
             tecnologias: ["JavaScript", "PHP", "MySQL", "HTML5", "CSS3"],
             categoria: "Web App / UI Design",
@@ -226,22 +233,23 @@ const data = {
         },
         {
             id: 10,
-            titulo: "Sistema de Gestión para Taller de reboninado - Robinar",
-            imagen_principal: "img/portafolio/taller-1/taller-1.png",
-            imagenes_extra: ["img/portafolio/taller-1/taller-2.png", "img/portafolio/taller-1/taller-3.png", "img/portafolio/taller-1/taller-4.png"],
-            descripcion: "Sistema web para la gestión integral de un taller. Permite control de clientes, facturación, gestión de cartera, control de ingresos y egresos, informes de ventas, etc.",
+            filtro: "erp",
+            titulo: "Sistema de Gestión para Taller de Rebobinado — Robinar",
+            imagen_principal: "img/portafolio/taller-1/taller-1.webp",
+            imagenes_extra: ["img/portafolio/taller-1/taller-2.webp", "img/portafolio/taller-1/taller-3.webp", "img/portafolio/taller-1/taller-4.webp"],
+            descripcion: "Sistema web para la gestión integral de un taller industrial. Permite control de clientes, facturación, gestión de cartera, control de ingresos y egresos e informes de ventas.",
             resultado: "Reducción del 60% en el tiempo de gestión administrativa y mejora en el control de inventarios y finanzas del taller.",
             tecnologias: ["JavaScript", "PHP", "MySQL", "HTML5", "CSS3"],
             categoria: "Web App / UI Design",
-            fecha: "2024- Presente",
+            fecha: "2024 - Presente",
             url: "#"
         },
-        
         {
             id: 11,
+            filtro: "redes",
             titulo: "Rediseño e Implementación de Infraestructura de Redes",
             imagen_principal: "img/portafolio/red/red-1.webp",
-            imagenes_extra: ["img/portafolio/red/red-1.jpg", "img/portafolio/red/red-2.jpg", "img/portafolio/red/red-3.jpg"],
+            imagenes_extra: ["img/portafolio/red/red-1-extra.webp", "img/portafolio/red/red-2.webp", "img/portafolio/red/red-3.webp"],
             descripcion: "Rediseño e implementación de infraestructura de red para una IPS. Incluyó cableado estructurado, configuración de routers y switches, instalación de Access Points y mantenimiento preventivo. La red soporta más de 50 dispositivos con alta disponibilidad y seguridad.",
             resultado: "Red estable y segura que soporta la operación diaria de la IPS sin interrupciones, con capacidad para crecimiento futuro.",
             tecnologias: ["Redes LAN/WAN", "TP-Link", "Seguridad de Redes"],
@@ -253,13 +261,14 @@ const data = {
 
     servicios: [
         {
-            titulo: "Mantenimiento y Soporte TI",
-            icono: "fa-solid fa-screwdriver-wrench",
-            desde: "Desde $40.000 COP",
+            titulo: "Desarrollo de Software & SaaS",
+            icono: "fa-solid fa-code",
+            desde: "Cotización personalizada",
             items: [
-                "Soporte técnico a equipos de cómputo presencial o remoto.",
-                "Mantenimiento preventivo y correctivo a equipos, servidores y cámaras.",
-                "Servicios a domicilio y/o remotos con respuesta rápida."
+                "Plataformas web multi-tenant, ERPs, POS y sistemas para IPS.",
+                "Integración con equipos médicos, APIs REST, WebSockets y bases de datos.",
+                "Arquitectura moderna en Cloudflare Workers, Node.js o Laravel.",
+                "Soporte evolutivo y acompañamiento post-entrega."
             ]
         },
         {
@@ -267,53 +276,58 @@ const data = {
             icono: "fa-solid fa-palette",
             desde: "Desde $600.000 COP",
             items: [
-                "Sitios web a la medida, responsive y optimizados para SEO.",
-                "Análisis e implementación de posicionamiento SEO.",
-                "Configuración de dominios y hosting incluida."
+                "Sitios web a la medida, rápidos, responsive y optimizados para SEO.",
+                "Tiendas online y vitrinas digitales conectadas a WhatsApp.",
+                "Configuración profesional de dominios, SSL y hosting incluida."
             ]
         },
         {
-            titulo: "Desarrollo de Software",
-            icono: "fa-solid fa-code",
+            titulo: "Servidores & Cloud",
+            icono: "fa-solid fa-server",
             desde: "Cotización personalizada",
             items: [
-                "Software a la medida según las necesidades del negocio.",
-                "Plataformas web, apps de escritorio y sistemas de gestión.",
-                "Integración con equipos, APIs y bases de datos.",
-                "Soporte y mantenimiento post-entrega."
+                "Despliegue en Cloudflare Edge (Workers, D1, R2), Linux y Windows Server.",
+                "Servidores web, bases de datos, backups automatizados y seguridad.",
+                "Monitoreo, alta disponibilidad y optimización de rendimiento."
             ]
         },
         {
             titulo: "Infraestructura de Redes",
             icono: "fa-solid fa-network-wired",
-            desde: "Desde $100.000 COP",
+            desde: "Cotización según alcance",
             items: [
-                "Cableado estructurado y cuartos de comunicaciones.",
-                "Configuración de routers, switches, VLANs y subredes.",
-                "Instalación de Access Points, bridges y repetidores.",
-                "Mantenimiento preventivo y correctivo."
-            ]
-        },
-        {
-            titulo: "Servidores",
-            icono: "fa-solid fa-server",
-            desde: "Cotización personalizada",
-            items: [
-                "Servidores físicos y virtuales: Web, FTP, BD, Windows y Linux.",
-                "Políticas de acceso, copias de seguridad y almacenamiento."
+                "Cableado estructurado y organización de cuartos de comunicaciones.",
+                "Configuración de routers, switches, VLANs y segmentación de red.",
+                "Instalación de Access Points empresariales y mantenimiento preventivo."
             ]
         },
         {
             titulo: "Consultoría TI",
             icono: "fa-solid fa-list-check",
-            desde: "Desde $100.000 COP",
+            desde: "Cotización según alcance",
             items: [
-                "Elaboración de Plan Estratégico de TI (PETI).",
-                "Consultoría en dominios, alojamientos y correos corporativos.",
-                "Evaluación y diseño de redes.",
-                "Asesoramiento en herramientas y plataformas tecnológicas."
+                "Diagnóstico tecnológico y Plan Estratégico de TI (PETI).",
+                "Auditoría de dominios, correos corporativos y seguridad de datos.",
+                "Asesoramiento para digitalizar operaciones manuales de tu empresa."
+            ]
+        },
+        {
+            titulo: "Soporte Técnico Especializado",
+            icono: "fa-solid fa-screwdriver-wrench",
+            desde: "Planes por evento o mensual",
+            items: [
+                "Soporte técnico empresarial presencial o remoto con respuesta rápida.",
+                "Mantenimiento preventivo y correctivo a equipos, servidores y CCTV.",
+                "Acompañamiento continuo para IPS, talleres y oficinas."
             ]
         }
+    ],
+
+    proceso: [
+        { num: "01", titulo: "Diagnóstico", texto: "Entendemos tu operación, cuellos de botella y objetivos para definir el alcance exacto sin sobrecostos." },
+        { num: "02", titulo: "Propuesta y Prototipo", texto: "Diseñamos la arquitectura, pantallas clave y cronograma claro antes de escribir la primera línea." },
+        { num: "03", titulo: "Desarrollo Ágil", texto: "Entregas iterativas con avances demostrables y pruebas automatizadas para garantizar estabilidad." },
+        { num: "04", titulo: "Despliegue y Soporte", texto: "Publicación en producción, capacitación al equipo y acompañamiento técnico continuo." }
     ],
 
     testimonios: [
@@ -387,6 +401,9 @@ function renderizarSecciones() {
                 <button class="btn-outline" onclick="scrollToSection('contacto')">
                     <i class="fa-regular fa-envelope"></i> Contáctame
                 </button>
+                <a href="resume.html" target="_blank" rel="noopener" class="btn-outline" style="text-decoration:none;">
+                    <i class="fa-regular fa-file-lines"></i> Descargar CV
+                </a>
             </div>
             <div class="scroll-hint">
                 <span>Desliza para explorar</span>
@@ -417,6 +434,7 @@ function renderizarSecciones() {
                     <p class="sobre-mi-bio">${data.sobreMi.bio}</p>
                     <p class="sobre-mi-bio" style="margin-top:1rem;">${data.sobreMi.bio2}</p>
                     <div class="sobre-mi-datos">
+                        <div class="dato-item"><i class="fa-solid fa-location-dot"></i>${data.sobreMi.ubicacion}</div>
                         <div class="dato-item"><i class="fa-solid fa-globe"></i>${data.sobreMi.sitioWeb}</div>
                         <div class="dato-item"><i class="fa-regular fa-envelope"></i>${data.sobreMi.correo}</div>
                         <div class="dato-item"><i class="fa-solid fa-phone"></i>${data.sobreMi.celular}</div>
@@ -432,7 +450,7 @@ function renderizarSecciones() {
 
     // ── EDUCACIÓN ─────────────────────────────────────────────
 
-    let  eduExpHtml = `</div>
+    let eduExpHtml = `
         <div style="padding-bottom:2.6rem;">
             <h3 class="sub-section-title" style="margin-bottom:1.5rem;">Perfil Profesional</h3>
             <p class="resumen-perfil">${data.educacionYExperiencia.resumen}</p>
@@ -506,10 +524,13 @@ function renderizarSecciones() {
         </section>`;
 
     // ── PORTAFOLIO ────────────────────────────────────────────
-    const portafolioHtml = data.portafolio.map(proj => `
-        <div class="portfolio-card" onclick="abrirModal(${proj.id})">
+    const portafolioHtml = data.portafolio.map(proj => {
+        const visibles = proj.tecnologias.slice(0, 4);
+        const extras = proj.tecnologias.length - visibles.length;
+        return `
+        <div class="portfolio-card" data-filtro="${proj.filtro || 'saas'}" onclick="abrirModal(${proj.id})">
             <div class="portfolio-card-img">
-                <img src="${proj.imagen_principal}" alt="${proj.titulo}">
+                <img src="${proj.imagen_principal}" alt="${proj.titulo}" loading="lazy" decoding="async">
                 <div class="portfolio-overlay">
                     <span><i class="fa-solid fa-eye"></i> Ver detalles</span>
                 </div>
@@ -521,14 +542,23 @@ function renderizarSecciones() {
                     <i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> ${proj.resultado}
                 </p>
                 <div class="portfolio-techs">
-                    ${proj.tecnologias.map(t => `<span class="tech-tag">${t}</span>`).join('')}
+                    ${visibles.map(t => `<span class="tech-tag">${t}</span>`).join('')}
+                    ${extras > 0 ? `<span class="tech-tag tech-tag-more">+${extras}</span>` : ''}
                 </div>
             </div>
-        </div>`).join('');
+        </div>`;
+    }).join('');
 
     html += `
         <section id="portafolio" class="section">
             <h2 class="section-title">Mi Portafolio</h2>
+            <div class="portfolio-filters" role="tablist" aria-label="Filtrar proyectos por categoría">
+                <button type="button" class="filter-btn active" data-filter="todos" onclick="filtrarPortafolio('todos', this)">Todos (${data.portafolio.length})</button>
+                <button type="button" class="filter-btn" data-filter="saas" onclick="filtrarPortafolio('saas', this)">SaaS &amp; Web Apps</button>
+                <button type="button" class="filter-btn" data-filter="salud" onclick="filtrarPortafolio('salud', this)">Salud / IPS</button>
+                <button type="button" class="filter-btn" data-filter="erp" onclick="filtrarPortafolio('erp', this)">ERP &amp; Talleres</button>
+                <button type="button" class="filter-btn" data-filter="redes" onclick="filtrarPortafolio('redes', this)">Redes</button>
+            </div>
             <div class="portfolio-grid">${portafolioHtml}</div>
         </section>`;
 
@@ -540,41 +570,28 @@ function renderizarSecciones() {
             <ul>${serv.items.map(li => `<li>${li}</li>`).join('')}</ul>
             <div class="service-footer">
                 <span class="service-desde">${serv.desde}</span>
-                <button class="btn-cotizar" onclick="scrollToSection('contacto')">
+                <button type="button" class="btn-cotizar" onclick="cotizarServicio('${serv.titulo.replace(/'/g, "\\'")}')">
                     Cotizar <i class="fa-solid fa-arrow-right"></i>
                 </button>
             </div>
+        </div>`).join('');
+
+    const procesoHtml = data.proceso.map(p => `
+        <div class="process-step">
+            <span class="process-num">${p.num}</span>
+            <h4>${p.titulo}</h4>
+            <p>${p.texto}</p>
         </div>`).join('');
 
     html += `
         <section id="servicios" class="section">
             <h2 class="section-title">Mis Servicios</h2>
             <div class="services-grid">${serviciosHtml}</div>
-        </section>`;
-
-    // ── TESTIMONIOS ───────────────────────────────────────────
-    /*const testimoniosHtml = data.testimonios.map(t => `
-        <div class="testimonio-card glass-effect ${t.placeholder ? 'testimonio-placeholder' : ''}">
-            <div class="testimonio-quote"><i class="fa-solid fa-quote-left"></i></div>
-            <p class="testimonio-texto">${t.texto}</p>
-            <div class="testimonio-autor">
-                <div class="testimonio-avatar">${t.avatar}</div>
-                <div>
-                    <strong>${t.nombre}</strong>
-                    <span>${t.cargo}</span>
-                </div>
+            <div class="process-block">
+                <h3 class="sub-section-title">Cómo trabajo</h3>
+                <div class="process-grid">${procesoHtml}</div>
             </div>
-            ${t.placeholder ? `<button class="btn-cotizar" style="margin-top:1.2rem;" onclick="scrollToSection('contacto')">Escribir recomendación <i class="fa-solid fa-arrow-right"></i></button>` : ''}
-        </div>`).join('');
-
-    html += `
-        <section id="testimonios" class="section">
-            <h2 class="section-title">Lo que dicen de mí</h2>
-            <p style="color:var(--text-muted);margin-bottom:3rem;font-size:1.05rem;">
-                La confianza se construye con resultados. Aquí algunos comentarios de quienes han trabajado conmigo.
-            </p>
-            <div class="testimonios-grid">${testimoniosHtml}</div>
-        </section>`;*/
+        </section>`;
 
     // ── CONTACTO ──────────────────────────────────────────────
     html += `
@@ -621,14 +638,48 @@ function renderizarSecciones() {
                         <div><strong>Sitio Web</strong><span>${data.sobreMi.sitioWeb}</span></div>
                     </div>
                     <a href="https://wa.me/573028414636?text=Hola%20Miguel%2C%20vi%20tu%20portafolio%20y%20me%20interesa%20tu%20trabajo"
-                       target="_blank" class="btn-whatsapp">
+                       target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
                         <i class="fa-brands fa-whatsapp"></i> Escríbeme por WhatsApp
                     </a>
                 </div>
             </div>
-        </section>`;
+        </section>
+        <footer class="site-footer">
+            <span>&copy; 2026 Miguel Zambrano · Ingeniero de Sistemas &amp; Desarrollador Full Stack</span>
+            <div class="footer-links">
+                <a href="#inicio" onclick="scrollToSection('inicio');return false;">Inicio</a>
+                <a href="resume.html" target="_blank" rel="noopener">Hoja de Vida (PDF)</a>
+                <a href="https://vitrinzo.com" target="_blank" rel="noopener noreferrer">Vitrinzo</a>
+                <a href="https://github.com/migzam10" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/miguel-zambrano-zabala-594a6919b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </footer>`;
 
     mainContent.innerHTML = html;
+}
+
+// ── Filtros de Portafolio & Cotización Pre-llenada ────────────
+function filtrarPortafolio(filtro, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    document.querySelectorAll('.portfolio-card').forEach(card => {
+        const match = filtro === 'todos' || card.getAttribute('data-filtro') === filtro;
+        card.style.display = match ? '' : 'none';
+    });
+}
+
+function cotizarServicio(titulo) {
+    scrollToSection('contacto');
+    const subjectEl = document.getElementById('subject');
+    const messageEl = document.getElementById('message');
+    if (subjectEl) {
+        subjectEl.value = 'Cotización: ' + titulo;
+        subjectEl.style.borderColor = 'var(--accent)';
+        setTimeout(() => { subjectEl.style.borderColor = ''; }, 1800);
+    }
+    if (messageEl) {
+        setTimeout(() => messageEl.focus({ preventScroll: true }), 450);
+    }
 }
 
 // ── Navegación por scroll ─────────────────────────────────────
@@ -654,7 +705,7 @@ function inicializarNavegacion() {
                 });
             }
         });
-    }, { threshold: 0.2, rootMargin: '0px 0px -60px 0px' });
+    }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
 
     sections.forEach(s => observer.observe(s));
 }
@@ -692,11 +743,47 @@ function inicializarFormulario() {
         e.preventDefault();
         const submitBtn = document.getElementById('submit-btn');
         const statusEl  = document.getElementById('form-status');
+        const nameEl    = document.getElementById('from_name');
+        const emailEl   = document.getElementById('from_email');
+        const subjectEl = document.getElementById('subject');
+        const messageEl = document.getElementById('message');
+
+        statusEl.textContent = '';
+        statusEl.className = 'form-status';
+
+        const nombre  = nameEl.value.trim();
+        const correo  = emailEl.value.trim();
+        const asunto  = subjectEl.value.trim();
+        const mensaje = messageEl.value.trim();
+        const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!nombre) {
+            statusEl.textContent = '⚠ Por favor ingresa tu nombre.';
+            statusEl.className = 'form-status status-error';
+            nameEl.focus();
+            return;
+        }
+        if (!emailRe.test(correo)) {
+            statusEl.textContent = '⚠ Por favor ingresa un correo electrónico válido.';
+            statusEl.className = 'form-status status-error';
+            emailEl.focus();
+            return;
+        }
+        if (!asunto) {
+            statusEl.textContent = '⚠ Por favor indica el asunto de tu consulta.';
+            statusEl.className = 'form-status status-error';
+            subjectEl.focus();
+            return;
+        }
+        if (mensaje.length < 10) {
+            statusEl.textContent = '⚠ Cuéntame un poco más sobre tu proyecto (mínimo 10 caracteres).';
+            statusEl.className = 'form-status status-error';
+            messageEl.focus();
+            return;
+        }
 
         submitBtn.disabled = true;
         submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Enviando...</span>';
-        statusEl.textContent = '';
-        statusEl.className = 'form-status';
 
         if (EMAILJS_PUBLIC_KEY === 'TU_PUBLIC_KEY') {
             statusEl.textContent = '⚠ Configura tus credenciales de EmailJS en app.js para activar el envío.';
@@ -735,19 +822,19 @@ function abrirModal(id) {
 
     // Procesar Imágenes Extra
     if (proyecto.imagenes_extra && proyecto.imagenes_extra.length > 0) {
-        contenidoGaleria += proyecto.imagenes_extra.map(img => 
+        contenidoGaleria += proyecto.imagenes_extra.map((img, idx) => 
             `<div style="border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,0.08);background:rgba(0,0,0,0.2);">
-                <img src="${img}" style="width:100%;height:100%;display:block;object-fit:cover;transition:transform 0.3s ease;">
+                <img src="${img}" alt="Captura ${idx + 1} de ${proyecto.titulo}" loading="lazy" decoding="async" class="modal-zoomable" onclick="abrirLightbox('${img}', 'Captura ${idx + 1} — ${proyecto.titulo.replace(/'/g, "\\'")}')" style="width:100%;height:100%;display:block;object-fit:cover;transition:transform 0.3s ease;">
              </div>`
         ).join('');
     }
 
     // Procesar Videos (YouTube)
     if (proyecto.videos && proyecto.videos.length > 0) {
-        contenidoGaleria += proyecto.videos.map(videoId => `
-            <a href="https://www.youtube.com/watch?v=${videoId}" target="_blank"
+        contenidoGaleria += proyecto.videos.map((videoId, idx) => `
+            <a href="https://www.youtube.com/watch?v=${videoId}" target="_blank" rel="noopener noreferrer" aria-label="Ver video demostrativo ${idx + 1} de ${proyecto.titulo} en YouTube"
             style="display:block;position:relative;border-radius:10px;overflow:hidden;cursor:pointer;border:1px solid rgba(255,255,255,0.08);">
-                <img src="https://img.youtube.com/vi/${videoId}/hqdefault.jpg"
+                <img src="https://img.youtube.com/vi/${videoId}/hqdefault.jpg" alt="Miniatura de video ${idx + 1} — ${proyecto.titulo}" loading="lazy" decoding="async"
                     style="width:100%;display:block;">
                 <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
                             background:rgba(0,0,0,0.4);">
@@ -774,23 +861,27 @@ function abrirModal(id) {
     const techsHtml = proyecto.tecnologias.map(t => `<span class="tech-tag">${t}</span>`).join('');
 
     // --- Botones de Acción ---
-    let botonesAccion = '';
+    const waTexto = encodeURIComponent(`Hola Miguel, vi "${proyecto.titulo}" en tu portafolio y me interesa conversar sobre un proyecto similar.`);
+    let botonesAccion = `
+        <a href="https://wa.me/573028414636?text=${waTexto}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="text-decoration:none;border-color:#25d366;color:#4ade80;">
+            <i class="fa-brands fa-whatsapp"></i> Consultar por WhatsApp
+        </a>`;
     if (proyecto.pdf_url) {
         botonesAccion += `
-            <a href="${proyecto.pdf_url}" target="_blank" class="btn-outline" style="text-decoration:none;">
+            <a href="${proyecto.pdf_url}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="text-decoration:none;">
                 <i class="fa-solid fa-file-pdf"></i> Descargar PDF
             </a>`;
     }
     if (proyecto.demo_url) {
         botonesAccion += `
-            <a href="${proyecto.demo_url}" target="_blank" class="btn-outline" style="text-decoration:none;">
+            <a href="${proyecto.demo_url}" target="_blank" rel="noopener noreferrer" class="btn-outline" style="text-decoration:none;">
                 <i class="fa-solid fa-store"></i> Probar Demo en vivo
             </a>`;
     }
     if (proyecto.url && proyecto.url !== '#') {
         const btnTexto = proyecto.url_label || 'Ver Proyecto en vivo';
         botonesAccion += `
-            <a href="${proyecto.url}" target="_blank" class="btn-primary" style="text-decoration:none;">
+            <a href="${proyecto.url}" target="_blank" rel="noopener noreferrer" class="btn-primary" style="text-decoration:none;">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i> ${btnTexto}
             </a>`;
     }
@@ -803,7 +894,7 @@ function abrirModal(id) {
                 <span class="tag"><i class="fa-regular fa-calendar"></i> ${proyecto.fecha}</span>
             </div>
         </div>
-        <img src="${proyecto.imagen_principal}" alt="${proyecto.titulo}" style="width:100%;height:auto;border-radius:10px;margin-bottom:1.5rem;box-shadow:0 6px 20px rgba(0,0,0,0.3);">
+        <img src="${proyecto.imagen_principal}" alt="${proyecto.titulo}" class="modal-zoomable" onclick="abrirLightbox('${proyecto.imagen_principal}', '${proyecto.titulo.replace(/'/g, "\\'")}')" style="width:100%;height:auto;border-radius:10px;margin-bottom:1.5rem;box-shadow:0 6px 20px rgba(0,0,0,0.3);transition:transform 0.3s ease;">
         <div style="background:rgba(74,222,128,0.08);border:1px solid rgba(74,222,128,0.2);border-radius:10px;padding:1.2rem;margin-bottom:1.5rem;">
             <p style="color:#4ade80;font-weight:700;margin-bottom:0.3rem;"><i class="fa-solid fa-circle-check"></i> Resultado</p>
             <p style="color:var(--text-muted);line-height:1.6;">${proyecto.resultado}</p>
@@ -826,8 +917,36 @@ function cerrarModal() {
     document.body.style.overflow = '';
 }
 
+// ── Lightbox Pantalla Completa ────────────────────────────────
+const lightbox      = document.getElementById('image-lightbox');
+const lightboxImg   = document.getElementById('lightbox-img');
+const lightboxClose = document.querySelector('.lightbox-close');
+
+function abrirLightbox(src, alt) {
+    if (!lightbox || !lightboxImg) return;
+    lightboxImg.src = src;
+    lightboxImg.alt = alt || 'Captura ampliada';
+    lightbox.classList.add('open');
+}
+
+function cerrarLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove('open');
+}
+
+if (lightboxClose) lightboxClose.addEventListener('click', cerrarLightbox);
+if (lightbox) {
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) cerrarLightbox(); });
+}
+
 closeBtn.addEventListener('click', cerrarModal);
 window.addEventListener('click', (e) => { if (e.target === modal) cerrarModal(); });
+window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        if (lightbox && lightbox.classList.contains('open')) cerrarLightbox();
+        else if (modal && modal.classList.contains('modal-show')) cerrarModal();
+    }
+});
 
 // ── Menú hamburguesa ──────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', () => {

@@ -1,0 +1,27 @@
+{
+  "name": "Miguel Zambrano — Portafolio & CV",
+  "short_name": "MigZam",
+  "description": "Portafolio profesional de Miguel Zambrano, Ingeniero de Sistemas y Desarrollador de Software Full Stack en Colombia.",
+  "start_url": "/cv.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "es-CO",
+  "icons": [
+    {
+      "src": "/img/favicon.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/img.png",
+      "sizes": "600x600",
+      "type": "image/png"
+    }
+  ]
+}

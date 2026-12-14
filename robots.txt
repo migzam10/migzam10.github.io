@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Evitar indexación de archivos internos o de texto plano irrelevantes
+Disallow: /socialapp/
+
+Sitemap: https://migzam.com/sitemap.xml
