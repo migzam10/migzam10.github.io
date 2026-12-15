@@ -187,7 +187,44 @@
 </head>
 <body>
 
-    <i class="bi bi-list mobile-nav-toggle" role="button" aria-label="Abrir menú de navegación" tabindex="0"></i>
+    <!-- Barra de navegación superior fija -->
+    <header id="top-nav">
+        <div class="nav-inner">
+            <a href="#inicio" class="nav-brand" onclick="scrollToSection('inicio');return false;">
+                <img src="img/foto-perfil.webp" alt="Miguel Zambrano" class="nav-avatar" width="36" height="36" decoding="async">
+                <span>Miguel <strong>Zambrano</strong></span>
+            </a>
+
+            <nav id="primary-nav" aria-label="Navegación principal">
+                <ul id="menu-list"></ul>
+                <div class="nav-mobile-actions">
+                    <a href="resume.html" target="_blank" rel="noopener" class="btn-cv-nav">
+                        <i class="fa-regular fa-file-lines" aria-hidden="true"></i> Descargar CV
+                    </a>
+                </div>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/miguel-zambrano-zabala-594a6919b/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Miguel Zambrano">
+                        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://github.com/migzam10/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Miguel Zambrano">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://x.com/migzam10" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter) de Miguel Zambrano">
+                        <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <a href="resume.html" target="_blank" rel="noopener" class="btn-cv-nav desktop-only">
+                    <i class="fa-regular fa-file-lines" aria-hidden="true"></i> CV PDF
+                </a>
+                <button type="button" class="mobile-nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+                    <i class="bi bi-list" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
 
     <div class="app-container">
         <main id="main-content">
@@ -209,30 +246,6 @@
                 </section>
             </noscript>
         </main>
-
-        <nav id="right-menu" aria-label="Navegación principal">
-            <div class="profile-section">
-                <div class="profile-img-container">
-                    <img src="img/foto-perfil.webp" alt="Fotografía de perfil de Miguel Zambrano, Ingeniero de Sistemas" class="profile-img" width="110" height="110" decoding="async">
-                </div>
-                <h2 class="profile-name">Miguel Zambrano</h2>
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/in/miguel-zambrano-zabala-594a6919b/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Miguel Zambrano">
-                        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
-                    </a>
-                    <a href="https://github.com/migzam10/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Miguel Zambrano">
-                        <i class="fa-brands fa-github" aria-hidden="true"></i>
-                    </a>
-                    <a href="https://x.com/migzam10" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter) de Miguel Zambrano">
-                        <i class="fa-brands fa-twitter" aria-hidden="true"></i>
-                    </a>
-                </div>
-            </div>
-            <ul id="menu-list"></ul>
-            <a href="resume.html" target="_blank" rel="noopener" class="btn-cv-sidebar">
-                <i class="fa-regular fa-file-lines" aria-hidden="true"></i> Ver / Descargar CV
-            </a>
-        </nav>
     </div>
 
     <!-- Botón flotante de WhatsApp -->

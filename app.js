@@ -16,7 +16,7 @@ const data = {
         saludo: "Hola, soy",
         nombre: "Miguel Zambrano",
         roles: ["Ingeniero de Sistemas", "Desarrollador Full Stack", "Arquitecto SaaS & Web", "Diseñador UI/UX"],
-        descripcion: "Convierto ideas y problemas reales en software funcional, plataformas SaaS, interfaces limpias y soluciones tecnológicas que generan impacto. +6 años de experiencia en desarrollo, infraestructura y automatización.",
+        descripcion: "Convierto ideas y problemas reales en software funcional, interfaces limpias y soluciones tecnológicas que generan impacto. +6 años de experiencia en desarrollo, infraestructura y automatización.",
     },
 
     sobreMi: {
@@ -27,7 +27,7 @@ const data = {
         sitioWeb: "www.migzam.com",
         correo: "miguel@migzam.com",
         celular: "+57 302 8414 636",
-        ubicacion: "Colombia (Barranquilla / Antioquia · Remoto)",
+        ubicacion: "Colombia (Antioquia / Barranquilla · Remoto)",
         profesion: "Ingeniero de Sistemas / Desarrollador Full Stack",
         stats: [
             { valor: "6+", label: "Años de experiencia" },
@@ -61,34 +61,31 @@ const data = {
     },
 
     habilidades: {
-        barras: [
-            { nombre: "JavaScript / Frontend", porcentaje: 85 },
-            { nombre: "PHP & MySQL",           porcentaje: 85 },
-            { nombre: "Python / Java",          porcentaje: 70 },
-            { nombre: "GNU/Linux & Windows Server", porcentaje: 90 },
-            { nombre: "GIT & Control de versiones", porcentaje: 95 },
-            { nombre: "Excel avanzado",         porcentaje: 95 },
-        ],
-        tecnologias: [
-            { nombre: "HTML5",      icono: "fa-brands fa-html5",      color: "#e34f26" },
-            { nombre: "CSS3",       icono: "fa-brands fa-css3-alt",   color: "#1572b6" },
-            { nombre: "JavaScript", icono: "fa-brands fa-js",         color: "#f7df1e" },
-            { nombre: "Node.js",    icono: "fa-brands fa-node-js",    color: "#68a063" },
-            { nombre: "PHP",        icono: "fa-brands fa-php",        color: "#777bb4" },
-            { nombre: "Laravel",    icono: "fa-brands fa-laravel",    color: "#ff2d20" },
-            { nombre: "Python",     icono: "fa-brands fa-python",     color: "#3776ab" },
-            { nombre: "PostgreSQL", icono: "fa-solid fa-database",    color: "#336791" },
-            { nombre: "MySQL",      icono: "fa-solid fa-database",    color: "#4479a1" },
-            { nombre: "Git",        icono: "fa-brands fa-git-alt",    color: "#f05032" },
-            { nombre: "GitHub",     icono: "fa-brands fa-github",     color: "#f8fafc" },
-            { nombre: "Linux",      icono: "fa-brands fa-linux",      color: "#fcc624" },
-            { nombre: "Windows",    icono: "fa-brands fa-windows",    color: "#0078d4" },
-            { nombre: "Java",       icono: "fa-brands fa-java",       color: "#21759b" },
-            { nombre: "Android",    icono: "fa-brands fa-android",    color: "#3ddc84" },
-            { nombre: "TypeScript", icono: "fa-solid fa-code",        color: "#3178c6" },
-            { nombre: "Tailwind CSS", icono: "fa-solid fa-wind",      color: "#38bdf8" },
-            { nombre: "Cloudflare", icono: "fa-brands fa-cloudflare", color: "#f38020" },
-            
+        grupos: [
+            {
+                titulo: "Frontend & UI/UX",
+                icono: "fa-solid fa-layer-group",
+                descripcion: "Interfaces limpias, rápidas, accesibles y diseñadas bajo filosofía Mobile-First.",
+                items: ["TypeScript", "JavaScript (ES6+)", "HTML5 Semántico", "CSS3", "Tailwind CSS v4", "Bootstrap 5", "Vite", "PWA", "Chart.js"]
+            },
+            {
+                titulo: "Backend, APIs & Tiempo Real",
+                icono: "fa-solid fa-gears",
+                descripcion: "Arquitecturas multi-tenant, APIs REST seguras, sincronización en vivo e integración de hardware.",
+                items: ["Node.js", "Hono", "Express", "PHP 8", "Laravel 11", "Socket.IO / WebSockets", "REST API", "Python", "API Serial", "Java / Kotlin"]
+            },
+            {
+                titulo: "Cloud, Edge & Bases de Datos",
+                icono: "fa-solid fa-cloud",
+                descripcion: "Despliegue serverless de baja latencia, almacenamiento CDN y modelado relacional robusto.",
+                items: ["Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "PostgreSQL", "MySQL 8", "SQLite", "Vitest", "Git & GitHub"]
+            },
+            {
+                titulo: "Infraestructura, Servidores & Redes",
+                icono: "fa-solid fa-network-wired",
+                descripcion: "Continuidad operativa para IPS y empresas: redes LAN/WAN, servidores y seguridad.",
+                items: ["GNU/Linux", "Windows Server", "Apache / Nginx", "Redes LAN/WAN", "VLANs & Routers", "Dominios & SSL", "Backups & DR", "SCRUM"]
+            }
         ]
     },
 
@@ -96,6 +93,7 @@ const data = {
         {
             id: 1,
             filtro: "saas",
+            slug: "vitrinzo.com",
             titulo: "Vitrinzo — Plataforma SaaS Multi-Tienda de E-Commerce & POS",
             imagen_principal: "img/portafolio/vitrinzo/vitrinzo-demo.webp",
             imagenes_extra: [
@@ -115,6 +113,7 @@ const data = {
         {
             id: 2,
             filtro: "salud",
+            slug: "turnero.ips",
             titulo: "Turnero — Sistema de Gestión de Turnos y Llamado en Sala para IPS",
             imagen_principal: "img/portafolio/turnero/turnero-menu.webp",
             imagenes_extra: [
@@ -137,6 +136,7 @@ const data = {
         {
             id: 3,
             filtro: "erp",
+            slug: "ingecosmos.erp",
             titulo: "INGECOSMOS — Sistema de Gestión Integral para Taller Automotriz",
             imagen_principal: "img/portafolio/ingecosmos/ingecosmos-crear-ot.webp",
             imagenes_extra: [
@@ -155,6 +155,7 @@ const data = {
         {
             id: 4,
             filtro: "salud",
+            slug: "lab-serial.py",
             titulo: "Software de Integración para Equipos de Laboratorio Clínico",
             imagen_principal: "img/portafolio/lis/lis-1.webp",
             imagenes_extra: [],
@@ -169,6 +170,7 @@ const data = {
         {
             id: 5,
             filtro: "saas",
+            slug: "asariaperfumes.app",
             titulo: "Aplicación Web para Gestión de Ventas e Inventario — PerfumesApp",
             imagen_principal: "img/portafolio/perfumesapp/perfumesapp-1.webp",
             imagenes_extra: ["img/portafolio/perfumesapp/perfumesapp-2.webp", "img/portafolio/perfumesapp/perfumesapp-3.webp", "img/portafolio/perfumesapp/perfumesapp-4.webp"],
@@ -182,6 +184,7 @@ const data = {
         {
             id: 6,
             filtro: "saas",
+            slug: "laspizzas.migzam.com",
             titulo: "POS Web — Laspizzas",
             imagen_principal: "img/portafolio/laspizzas/laspizzas-1.webp",
             imagenes_extra: ["img/portafolio/laspizzas/laspizzas-2.webp", "img/portafolio/laspizzas/laspizzas-3.webp", "img/portafolio/laspizzas/laspizzas-4.webp"],
@@ -195,6 +198,7 @@ const data = {
         {
             id: 7,
             filtro: "erp",
+            slug: "taller-gestion.app",
             titulo: "Sistema de Gestión para Taller Automotriz",
             imagen_principal: "img/portafolio/talleres/taller-1.webp",
             imagenes_extra: ["img/portafolio/talleres/taller-2.webp", "img/portafolio/talleres/taller-3.webp", "img/portafolio/talleres/taller-4.webp"],
@@ -208,6 +212,7 @@ const data = {
         {
             id: 8,
             filtro: "salud",
+            slug: "ssobq.com",
             titulo: "Sitio Web Institucional — SSO Salud Ocupacional",
             imagen_principal: "img/portafolio/sso/sso-1.webp",
             imagenes_extra: ["img/portafolio/sso/sso-2.webp", "img/portafolio/sso/sso-3.webp"],
@@ -221,6 +226,7 @@ const data = {
         {
             id: 9,
             filtro: "salud",
+            slug: "tarifas-ips.app",
             titulo: "Sistema de Gestión de Tarifas y Servicios para IPS",
             imagen_principal: "img/portafolio/proovedoresIPS/tarifas-1.webp",
             imagenes_extra: ["img/portafolio/proovedoresIPS/tarifas-2.webp", "img/portafolio/proovedoresIPS/tarifas-3.webp", "img/portafolio/proovedoresIPS/tarifas-4.webp"],
@@ -234,6 +240,7 @@ const data = {
         {
             id: 10,
             filtro: "erp",
+            slug: "robinar.erp",
             titulo: "Sistema de Gestión para Taller de Rebobinado — Robinar",
             imagen_principal: "img/portafolio/taller-1/taller-1.webp",
             imagenes_extra: ["img/portafolio/taller-1/taller-2.webp", "img/portafolio/taller-1/taller-3.webp", "img/portafolio/taller-1/taller-4.webp"],
@@ -247,6 +254,7 @@ const data = {
         {
             id: 11,
             filtro: "redes",
+            slug: "infraestructura-lan",
             titulo: "Rediseño e Implementación de Infraestructura de Redes",
             imagen_principal: "img/portafolio/red/red-1.webp",
             imagenes_extra: ["img/portafolio/red/red-1-extra.webp", "img/portafolio/red/red-2.webp", "img/portafolio/red/red-3.webp"],
@@ -379,35 +387,62 @@ const mainContent = document.getElementById('main-content');
 function renderizarSecciones() {
     let html = '';
 
-    // ── INICIO ────────────────────────────────────────────────
+    // ── INICIO (2 COLUMNAS + BENTO SHOWCASE) ──────────────────
     const badgeColor = data.disponible ? '#4ade80' : '#f87171';
     const badgeText  = data.disponible ? 'Disponible para proyectos' : 'Sin cupos por el momento';
+    const destacados = data.portafolio.slice(0, 3);
+    const bentoProjectsHtml = destacados.map(p => `
+        <button type="button" class="bento-project" onclick="abrirModal(${p.id})">
+            <img src="${p.imagen_principal}" alt="${p.titulo}" width="56" height="40" decoding="async">
+            <div class="bento-project-info">
+                <strong>${p.titulo.split('—')[0].trim()}</strong>
+                <span>${p.categoria}</span>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </button>`).join('');
 
     html += `
         <section id="inicio" class="section visible">
-            <div class="badge-disponible" style="--badge-color:${badgeColor}">
-                <span class="badge-dot"></span>${badgeText}
-            </div>
-            <h2 class="hero-saludo">${data.inicio.saludo}</h2>
-            <h1 class="hero-nombre">${data.inicio.nombre}</h1>
-            <h3 class="hero-typed">
-                <span class="typed" style="color:var(--accent);border-right:2px solid var(--accent);padding-right:5px;"></span>
-            </h3>
-            <p class="hero-desc">${data.inicio.descripcion}</p>
-            <div class="hero-ctas">
-                <button class="btn-primary" onclick="scrollToSection('portafolio')">
-                    <i class="fa-solid fa-book-open"></i> Ver mi trabajo
-                </button>
-                <button class="btn-outline" onclick="scrollToSection('contacto')">
-                    <i class="fa-regular fa-envelope"></i> Contáctame
-                </button>
-                <a href="resume.html" target="_blank" rel="noopener" class="btn-outline" style="text-decoration:none;">
-                    <i class="fa-regular fa-file-lines"></i> Descargar CV
-                </a>
-            </div>
-            <div class="scroll-hint">
-                <span>Desliza para explorar</span>
-                <i class="fa-solid fa-chevron-down"></i>
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <div class="badge-disponible" style="--badge-color:${badgeColor}">
+                        <span class="badge-dot"></span>${badgeText}
+                    </div>
+                    <h2 class="hero-saludo">${data.inicio.saludo}</h2>
+                    <h1 class="hero-nombre">${data.inicio.nombre}</h1>
+                    <h3 class="hero-typed">
+                        <span class="typed" style="color:var(--accent);border-right:2px solid var(--accent);padding-right:5px;"></span>
+                    </h3>
+                    <p class="hero-desc">${data.inicio.descripcion}</p>
+                    <div class="hero-ctas">
+                        <button type="button" class="btn-primary" onclick="scrollToSection('portafolio')">
+                            <i class="fa-solid fa-book-open"></i> Ver mi trabajo
+                        </button>
+                        <button type="button" class="btn-outline" onclick="scrollToSection('contacto')">
+                            <i class="fa-regular fa-envelope"></i> Contáctame
+                        </button>
+                        <a href="resume.html" target="_blank" rel="noopener" class="btn-outline">
+                            <i class="fa-regular fa-file-lines"></i> Descargar CV
+                        </a>
+                    </div>
+                </div>
+
+                <aside class="hero-bento" aria-label="Resumen destacado">
+                    <div class="bento-profile">
+                        <img src="${data.sobreMi.foto}" alt="Miguel Zambrano" width="60" height="60" decoding="async">
+                        <div class="bento-profile-meta">
+                            <strong>Miguel Zambrano</strong>
+                            <span>${data.sobreMi.ubicacion}</span>
+                        </div>
+                    </div>
+                    <span class="bento-label">Sistemas estrella en producción</span>
+                    <div class="bento-projects">${bentoProjectsHtml}</div>
+                    <div class="bento-stats">
+                        <div class="bento-stat"><strong>6+</strong><span>Años exp.</span></div>
+                        <div class="bento-stat"><strong>10+</strong><span>Proyectos</span></div>
+                        <div class="bento-stat"><strong>100%</strong><span>Producción</span></div>
+                    </div>
+                </aside>
             </div>
         </section>
     `;
@@ -421,11 +456,12 @@ function renderizarSecciones() {
 
     html += `
         <section id="sobre-mi" class="section">
+            <span class="section-kicker">Perfil</span>
             <h2 class="section-title">Sobre mí</h2>
             <div class="sobre-mi-grid">
                 <div class="sobre-mi-foto-col">
                     <div class="sobre-mi-foto-wrap">
-                        <img src="${data.sobreMi.foto}" alt="Miguel Zambrano" class="sobre-mi-foto">
+                        <img src="${data.sobreMi.foto}" alt="Miguel Zambrano" class="sobre-mi-foto" loading="lazy" decoding="async">
                     </div>
                     <div class="stats-row">${statsHtml}</div>
                 </div>
@@ -440,7 +476,7 @@ function renderizarSecciones() {
                         <div class="dato-item"><i class="fa-solid fa-phone"></i>${data.sobreMi.celular}</div>
                         <div class="dato-item"><i class="fa-solid fa-briefcase"></i>${data.sobreMi.profesion}</div>
                     </div>
-                    <button class="btn-primary" style="margin-top:2rem;" onclick="scrollToSection('contacto')">
+                    <button type="button" class="btn-primary" style="margin-top:2rem;" onclick="scrollToSection('contacto')">
                         <i class="fa-regular fa-paper-plane"></i> Hablemos de tu proyecto
                     </button>
                 </div>
@@ -448,109 +484,104 @@ function renderizarSecciones() {
         </section>
     `;
 
-    // ── EDUCACIÓN ─────────────────────────────────────────────
-
-    let eduExpHtml = `
-        <div style="padding-bottom:2.6rem;">
-            <h3 class="sub-section-title" style="margin-bottom:1.5rem;">Perfil Profesional</h3>
-            <p class="resumen-perfil">${data.educacionYExperiencia.resumen}</p>
-        </div>`;
-
-    eduExpHtml += `<h3 class="sub-section-title" style="padding-bottom:1.2rem;">Estudios</h3><div class="timeline">`;
-    
-    data.educacionYExperiencia.estudios.forEach(item => {
-        eduExpHtml += `
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-content">
-                    <h3>${item.tipo}</h3>
-                    <span class="timeline-date">${item.fecha}</span>
-                    <p class="timeline-inst">${item.institucion}</p>
-                    ${item.detalle ? `<p class="timeline-detail">${item.detalle}</p>` : ''}
-                </div>
-            </div>`;
-    });
-    eduExpHtml += `</div><h3 class="sub-section-title" style="margin-top:3rem; padding-bottom:1.2rem;">Experiencia Laboral</h3><div class="timeline">`;
-    data.educacionYExperiencia.experiencia.forEach(item => {
-        eduExpHtml += `
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-content">
-                    <h3>${item.cargo}</h3>
-                    <span class="timeline-date">${item.fecha}</span>
-                    <p class="timeline-inst" style="color:var(--accent);font-weight:500;">${item.empresa}</p>
-                    <p class="timeline-detail" style="margin-top:0.5rem;line-height:1.6;">${item.detalle}</p>
-                </div>
-            </div>`;
-    });
-    
-    html += `
-        <section id="educacion" class="section">
-            <h2 class="section-title">Educación y Experiencia</h2>
-            ${eduExpHtml}
-        </section>`;
-
-    // ── HABILIDADES ───────────────────────────────────────────
-    const barrasHtml = data.habilidades.barras.map(skill => `
-        <div style="margin-bottom:1.5rem;">
-            <div style="display:flex;justify-content:space-between;margin-bottom:0.4rem;">
-                <span>${skill.nombre}</span>
-                <span style="color:var(--accent);font-weight:600;">${skill.porcentaje}%</span>
-            </div>
-            <div class="skill-bar-container">
-                <div class="skill-bar" data-width="${skill.porcentaje}"></div>
+    // ── EDUCACIÓN Y EXPERIENCIA ───────────────────────────────
+    const experienciaHtml = data.educacionYExperiencia.experiencia.map(item => `
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <h3>${item.cargo}</h3>
+                <span class="timeline-date">${item.fecha}</span>
+                <p class="timeline-inst" style="color:var(--accent);font-weight:600;">${item.empresa}</p>
+                <p class="timeline-detail">${item.detalle}</p>
             </div>
         </div>`).join('');
 
-    const techHtml = data.habilidades.tecnologias.map(t => `
-        <div class="tech-badge">
-            <i class="${t.icono}" style="color:${t.color};font-size:1.8rem;"></i>
-            <span>${t.nombre}</span>
+    const estudiosHtml = data.educacionYExperiencia.estudios.map(item => `
+        <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+                <h3>${item.tipo}</h3>
+                <span class="timeline-date">${item.fecha}</span>
+                <p class="timeline-inst">${item.institucion}</p>
+                ${item.detalle ? `<p class="timeline-detail">${item.detalle}</p>` : ''}
+            </div>
+        </div>`).join('');
+
+    html += `
+        <section id="educacion" class="section">
+            <span class="section-kicker">Trayectoria</span>
+            <h2 class="section-title">Educación y Experiencia</h2>
+            <p class="resumen-perfil">${data.educacionYExperiencia.resumen}</p>
+            <div class="edu-exp-columns">
+                <div>
+                    <h3 class="sub-section-title">Experiencia Laboral</h3>
+                    <div class="timeline">${experienciaHtml}</div>
+                </div>
+                <div>
+                    <h3 class="sub-section-title">Formación Académica</h3>
+                    <div class="timeline">${estudiosHtml}</div>
+                </div>
+            </div>
+        </section>`;
+
+    // ── HABILIDADES POR ESPECIALIDAD ──────────────────────────
+    const clustersHtml = data.habilidades.grupos.map(g => `
+        <div class="skill-cluster-card">
+            <div class="cluster-head">
+                <div class="cluster-icon"><i class="${g.icono}" aria-hidden="true"></i></div>
+                <h3>${g.titulo}</h3>
+            </div>
+            <p class="cluster-desc">${g.descripcion}</p>
+            <div class="cluster-pills">
+                ${g.items.map(it => `<span class="tech-pill">${it}</span>`).join('')}
+            </div>
         </div>`).join('');
 
     html += `
         <section id="habilidades" class="section">
+            <span class="section-kicker">Stack Técnico</span>
             <h2 class="section-title">Mis Habilidades</h2>
-            <div class="habilidades-grid">
-                <div>
-                    <h3 class="sub-section-title" style="margin-bottom:1.5rem;">Nivel de dominio</h3>
-                    ${barrasHtml}
-                </div>
-                <div>
-                    <h3 class="sub-section-title" style="margin-bottom:1.5rem;">Stack tecnológico</h3>
-                    <div class="tech-grid">${techHtml}</div>
-                </div>
-            </div>
+            <div class="skill-clusters-grid">${clustersHtml}</div>
         </section>`;
 
-    // ── PORTAFOLIO ────────────────────────────────────────────
+    // ── PORTAFOLIO CON MARCOS DE NAVEGADOR ────────────────────
     const portafolioHtml = data.portafolio.map(proj => {
         const visibles = proj.tecnologias.slice(0, 4);
         const extras = proj.tecnologias.length - visibles.length;
+        const slugLabel = proj.slug || proj.categoria.toLowerCase();
         return `
-        <div class="portfolio-card" data-filtro="${proj.filtro || 'saas'}" onclick="abrirModal(${proj.id})">
-            <div class="portfolio-card-img">
-                <img src="${proj.imagen_principal}" alt="${proj.titulo}" loading="lazy" decoding="async">
-                <div class="portfolio-overlay">
-                    <span><i class="fa-solid fa-eye"></i> Ver detalles</span>
+        <article class="portfolio-card" data-filtro="${proj.filtro || 'saas'}" onclick="abrirModal(${proj.id})">
+            <div class="browser-frame">
+                <div class="browser-bar" aria-hidden="true">
+                    <span class="browser-dot r"></span>
+                    <span class="browser-dot y"></span>
+                    <span class="browser-dot g"></span>
+                    <span class="browser-slug">${slugLabel}</span>
+                </div>
+                <div class="portfolio-card-img">
+                    <img src="${proj.imagen_principal}" alt="${proj.titulo}" loading="lazy" decoding="async">
+                    <div class="portfolio-overlay">
+                        <span><i class="fa-solid fa-eye"></i> Ver detalles</span>
+                    </div>
                 </div>
             </div>
             <div class="portfolio-card-body">
                 <span class="portfolio-cat">${proj.categoria}</span>
                 <h3>${proj.titulo}</h3>
                 <p class="portfolio-resultado">
-                    <i class="fa-solid fa-circle-check" style="color:#4ade80;"></i> ${proj.resultado}
+                    <i class="fa-solid fa-circle-check" style="color:#4ade80;margin-top:2px;"></i> ${proj.resultado}
                 </p>
                 <div class="portfolio-techs">
                     ${visibles.map(t => `<span class="tech-tag">${t}</span>`).join('')}
                     ${extras > 0 ? `<span class="tech-tag tech-tag-more">+${extras}</span>` : ''}
                 </div>
             </div>
-        </div>`;
+        </article>`;
     }).join('');
 
     html += `
         <section id="portafolio" class="section">
+            <span class="section-kicker">Proyectos en Producción</span>
             <h2 class="section-title">Mi Portafolio</h2>
             <div class="portfolio-filters" role="tablist" aria-label="Filtrar proyectos por categoría">
                 <button type="button" class="filter-btn active" data-filter="todos" onclick="filtrarPortafolio('todos', this)">Todos (${data.portafolio.length})</button>
@@ -563,9 +594,10 @@ function renderizarSecciones() {
         </section>`;
 
     // ── SERVICIOS ─────────────────────────────────────────────
-    const serviciosHtml = data.servicios.map(serv => `
-        <div class="service-card glass-effect">
-            <div class="service-icon"><i class="${serv.icono}"></i></div>
+    const serviciosHtml = data.servicios.map((serv, idx) => `
+        <div class="service-card glass-effect ${idx === 0 ? 'service-card-featured' : ''}">
+            ${idx === 0 ? '<span class="service-featured-badge">Más solicitado</span>' : ''}
+            <div class="service-icon"><i class="${serv.icono}" aria-hidden="true"></i></div>
             <h3>${serv.titulo}</h3>
             <ul>${serv.items.map(li => `<li>${li}</li>`).join('')}</ul>
             <div class="service-footer">
@@ -585,9 +617,11 @@ function renderizarSecciones() {
 
     html += `
         <section id="servicios" class="section">
+            <span class="section-kicker">Soluciones</span>
             <h2 class="section-title">Mis Servicios</h2>
             <div class="services-grid">${serviciosHtml}</div>
             <div class="process-block">
+                <span class="section-kicker">Metodología</span>
                 <h3 class="sub-section-title">Cómo trabajo</h3>
                 <div class="process-grid">${procesoHtml}</div>
             </div>
@@ -596,6 +630,7 @@ function renderizarSecciones() {
     // ── CONTACTO ──────────────────────────────────────────────
     html += `
         <section id="contacto" class="section">
+            <span class="section-kicker">Hablemos</span>
             <h2 class="section-title">Contacto</h2>
             <p class="contact-intro">¿Tienes un proyecto en mente? Escríbeme y te respondo en menos de 24 horas.</p>
             <div class="contact-wrapper">
@@ -697,7 +732,6 @@ function inicializarNavegacion() {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('visible');
-                if (entry.target.id === 'habilidades') animarHabilidades();
                 const id = entry.target.id;
                 menuItems.forEach(nav => {
                     nav.classList.remove('active');
@@ -708,13 +742,6 @@ function inicializarNavegacion() {
     }, { threshold: 0.05, rootMargin: '0px 0px -40px 0px' });
 
     sections.forEach(s => observer.observe(s));
-}
-
-// ── Habilidades ───────────────────────────────────────────────
-function animarHabilidades() {
-    document.querySelectorAll('.skill-bar').forEach(bar => {
-        bar.style.width = bar.getAttribute('data-width') + '%';
-    });
 }
 
 
@@ -822,7 +849,7 @@ function abrirModal(id) {
 
     // Procesar Imágenes Extra
     if (proyecto.imagenes_extra && proyecto.imagenes_extra.length > 0) {
-        contenidoGaleria += proyecto.imagenes_extra.map((img, idx) => 
+        contenidoGaleria += proyecto.imagenes_extra.map((img, idx) =>
             `<div style="border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,0.08);background:rgba(0,0,0,0.2);">
                 <img src="${img}" alt="Captura ${idx + 1} de ${proyecto.titulo}" loading="lazy" decoding="async" class="modal-zoomable" onclick="abrirLightbox('${img}', 'Captura ${idx + 1} — ${proyecto.titulo.replace(/'/g, "\\'")}')" style="width:100%;height:100%;display:block;object-fit:cover;transition:transform 0.3s ease;">
              </div>`
@@ -848,7 +875,7 @@ function abrirModal(id) {
     }
 
     // Unificar en el contenedor de Galería
-    const galeriaHtml = contenidoGaleria !== '' 
+    const galeriaHtml = contenidoGaleria !== ''
         ? `<div style="margin-top:2rem;border-top:1px solid rgba(255,255,255,0.1);padding-top:1.5rem;">
                <h3 style="color:var(--accent);margin-bottom:1rem;font-size:1.15rem;display:flex;align-items:center;gap:0.5rem;">
                    <i class="fa-solid fa-images"></i> Galería y Capturas del Sistema
@@ -948,24 +975,32 @@ window.addEventListener('keydown', (e) => {
     }
 });
 
-// ── Menú hamburguesa ──────────────────────────────────────────
+// ── Menú hamburguesa (barra superior responsive) ──────────────
 document.addEventListener('DOMContentLoaded', () => {
     const menuToggle = document.querySelector('.mobile-nav-toggle');
-    const rightMenu  = document.getElementById('right-menu');
+    const toggleIcon = menuToggle ? menuToggle.querySelector('i') : null;
+    const primaryNav = document.getElementById('primary-nav');
 
-    if (menuToggle && rightMenu) {
+    const cerrarMenuMovil = () => {
+        if (!primaryNav || !menuToggle) return;
+        primaryNav.classList.remove('active');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        if (toggleIcon) toggleIcon.classList.replace('bi-x', 'bi-list');
+    };
+
+    if (menuToggle && primaryNav) {
         menuToggle.addEventListener('click', () => {
-            rightMenu.classList.toggle('active');
-            menuToggle.classList.contains('bi-list')
-                ? menuToggle.classList.replace('bi-list', 'bi-x')
-                : menuToggle.classList.replace('bi-x', 'bi-list');
+            const abierto = primaryNav.classList.toggle('active');
+            menuToggle.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+            if (toggleIcon) {
+                abierto ? toggleIcon.classList.replace('bi-list', 'bi-x') : toggleIcon.classList.replace('bi-x', 'bi-list');
+            }
         });
     }
 
     document.addEventListener('click', (e) => {
-        if (e.target.classList.contains('menu-item') && window.innerWidth <= 992) {
-            rightMenu.classList.remove('active');
-            menuToggle.classList.replace('bi-x', 'bi-list');
+        if (e.target.closest('.menu-item') && window.innerWidth <= 960) {
+            cerrarMenuMovil();
         }
     });
 });
