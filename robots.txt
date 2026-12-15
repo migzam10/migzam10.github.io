@@ -4,4 +4,6 @@ Allow: /
 # Evitar indexación de archivos internos o de texto plano irrelevantes
 Disallow: /socialapp/
 
+# Sitemap oficial y resumen estructurado para buscadores e IA
 Sitemap: https://migzam.com/sitemap.xml
+# LLMs: https://migzam.com/llms.txt

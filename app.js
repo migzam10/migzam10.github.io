@@ -27,7 +27,7 @@ const data = {
         sitioWeb: "www.migzam.com",
         correo: "miguel@migzam.com",
         celular: "+57 302 8414 636",
-        ubicacion: "Colombia (Antioquia / Barranquilla · Remoto)",
+        ubicacion: "Antioquia, Colombia · Remoto",
         profesion: "Ingeniero de Sistemas / Desarrollador Full Stack",
         stats: [
             { valor: "6+", label: "Años de experiencia" },
@@ -282,10 +282,10 @@ const data = {
         {
             titulo: "Diseño y Desarrollo Web",
             icono: "fa-solid fa-palette",
-            desde: "Desde $600.000 COP",
+            desde: "Desde $400.000 COP",
             items: [
                 "Sitios web a la medida, rápidos, responsive y optimizados para SEO.",
-                "Tiendas online y vitrinas digitales conectadas a WhatsApp.",
+                "Sitios web corporativos, landing pages y portafolios profesionales.",
                 "Configuración profesional de dominios, SSL y hosting incluida."
             ]
         },
@@ -338,6 +338,29 @@ const data = {
         { num: "04", titulo: "Despliegue y Soporte", texto: "Publicación en producción, capacitación al equipo y acompañamiento técnico continuo." }
     ],
 
+    faq: [
+        {
+            pregunta: "¿Cuánto cuesta desarrollar un software a medida o una página web en Colombia?",
+            respuesta: "Los sitios web corporativos inician desde $400.000 COP (con diseño responsive, SEO y configuración de dominio). Para plataformas SaaS, ERPs, sistemas para IPS o integraciones con equipos médicos, realizo una cotización personalizada según el alcance y módulos requeridos."
+        },
+        {
+            pregunta: "¿Dónde estás ubicado y atiendes clientes en otras ciudades o remoto?",
+            respuesta: "Vivo en Antioquia, soy de Barranquilla (donde cuento con varios clientes activos) y trabajo de forma remota para empresas en toda Colombia y el exterior, además de ofrecer acompañamiento presencial cuando un proyecto de infraestructura o redes lo requiere."
+        },
+        {
+            pregunta: "¿Qué tipo de sistemas empresariales desarrollas?",
+            respuesta: "Construyo plataformas SaaS multi-tenant (como Vitrinzo), sistemas de turnos en tiempo real para IPS (como Turnero con WebSockets, TTS e integración API/Biofile), ERPs para talleres automotrices (como INGECOSMOS en Laravel), puntos de venta mobile-first e integraciones por puerto serial para laboratorios clínicos."
+        },
+        {
+            pregunta: "¿Cómo funciona el proceso de desarrollo y entrega?",
+            respuesta: "Trabajamos en 4 etapas transparentes: diagnóstico inicial sin compromiso, propuesta técnica con cronograma y prototipo, desarrollo ágil con avances verificables y despliegue en producción con capacitación para tu equipo."
+        },
+        {
+            pregunta: "¿Ofreces soporte técnico, mantenimiento y despliegue en la nube después de entregar?",
+            respuesta: "Sí. Todos los proyectos incluyen despliegue en producción (Cloudflare Workers/D1/R2, servidores Linux o Windows Server), copias de seguridad automatizadas y planes opcionales de soporte técnico evolutivo."
+        }
+    ],
+
     testimonios: [
         {
             nombre: "Equipo SSO Salud Ocupacional",
@@ -369,22 +392,24 @@ function scrollToSection(id) {
     if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
-// ── Renderizar Menú ──────────────────────────────────────────
+// ── Renderizar Menú (solo si no está pre-renderizado) ────────
 const menuList = document.getElementById('menu-list');
-data.menu.forEach((item, index) => {
-    const li = document.createElement('li');
-    const targetId = crearId(item);
-    li.innerHTML = `
-        <a class="menu-item ${index === 0 ? 'active' : ''}" data-target="${targetId}">
-            <i class="${data.iconosMenu[index]}"></i> ${item}
-        </a>`;
-    menuList.appendChild(li);
-});
+if (menuList && menuList.children.length === 0) {
+    data.menu.forEach((item, index) => {
+        const li = document.createElement('li');
+        const targetId = crearId(item);
+        li.innerHTML = `
+            <a class="menu-item ${index === 0 ? 'active' : ''}" data-target="${targetId}">
+                <i class="${data.iconosMenu[index]}"></i> ${item}
+            </a>`;
+        menuList.appendChild(li);
+    });
+}
 
-// ── Renderizar Seccion es ─────────────────────────────────────
+// ── Renderizar Secciones ──────────────────────────────────────
 const mainContent = document.getElementById('main-content');
 
-function renderizarSecciones() {
+function construirHtmlSecciones() {
     let html = '';
 
     // ── INICIO (2 COLUMNAS + BENTO SHOWCASE) ──────────────────
@@ -627,6 +652,20 @@ function renderizarSecciones() {
             </div>
         </section>`;
 
+    // ── PREGUNTAS FRECUENTES (FAQ SEO) ────────────────────────
+    const faqHtml = data.faq.map((f, idx) => `
+        <details class="faq-item"${idx === 0 ? ' open' : ''}>
+            <summary>${f.pregunta}</summary>
+            <p>${f.respuesta}</p>
+        </details>`).join('');
+
+    html += `
+        <section id="faq" class="section">
+            <span class="section-kicker">Dudas Comunes</span>
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-list">${faqHtml}</div>
+        </section>`;
+
     // ── CONTACTO ──────────────────────────────────────────────
     html += `
         <section id="contacto" class="section">
@@ -690,7 +729,14 @@ function renderizarSecciones() {
             </div>
         </footer>`;
 
-    mainContent.innerHTML = html;
+    return html;
+}
+
+function renderizarSecciones() {
+    if (!mainContent) return;
+    // Si el HTML ya fue pre-renderizado estáticamente en index.html, hidratamos sin re-pintar
+    if (mainContent.querySelector('#inicio')) return;
+    mainContent.innerHTML = construirHtmlSecciones();
 }
 
 // ── Filtros de Portafolio & Cotización Pre-llenada ────────────
@@ -746,7 +792,9 @@ function inicializarNavegacion() {
 
 
 function inicializarEfectoEscritura() {
-    if (document.querySelector('.typed')) {
+    const typedEl = document.querySelector('.typed');
+    if (typedEl && typeof Typed !== 'undefined') {
+        typedEl.textContent = '';
         new Typed('.typed', {
             strings: data.inicio.roles,
             typeSpeed: 50, backSpeed: 10, backDelay: 1500,

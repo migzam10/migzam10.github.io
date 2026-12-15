@@ -1,0 +1,32 @@
+# Miguel Zambrano — Ingeniero de Sistemas & Desarrollador Full Stack
+
+> Portafolio profesional de Miguel Zambrano (MigZam), Ingeniero de Sistemas y Desarrollador de Software Full Stack en Colombia con más de 6 años de experiencia construyendo plataformas SaaS multi-tenant, sistemas en tiempo real para IPS, ERPs web, integraciones de laboratorio clínico e infraestructura TI.
+
+## URLs Principales
+- Portafolio Principal: https://migzam.com/
+- Hoja de Vida (CV imprimible / PDF): https://migzam.com/resume.html
+- Presentación Comercial Turnero (IPS): https://migzam.com/turnero/presentacion-ventas.html
+- Sitemap XML: https://migzam.com/sitemap.xml
+
+## Proyectos Estrella en Producción
+- **Vitrinzo (https://vitrinzo.com | Demo: https://demo.vitrinzo.com)**: Plataforma SaaS multi-tenant de comercio electrónico y POS sobre Cloudflare Workers, Hono, TypeScript, Cloudflare D1, Cloudflare R2 y Tailwind CSS v4. Vitrina digital por subdominio, inventario de 3 estados con descuento atómico, checkout verificado directo a WhatsApp con 0% de comisiones, Mini-CRM, Kardex y módulo financiero con margen neto real.
+- **Turnero (https://migzam.com/turnero/presentacion-ventas.html)**: Sistema en tiempo real para gestión de turnos y llamado audiovisual en salas de espera de IPS. Construido con Node.js, Express, PostgreSQL, Socket.IO, síntesis de voz TTS, métricas T1–T5 e integración vía API REST (HIS/ERP) y extensión no invasiva para Biofile.
+- **INGECOSMOS**: ERP web mobile-first para talleres automotrices en Laravel 11, PHP 8.2 y MySQL 8 (Órdenes de Trabajo, Torre de Control en vivo, cotizador, almacén y liquidación de técnicos).
+- **Integración de Laboratorio Clínico**: Extracción automática de resultados vía puerto serial (URIT 3010 y Mindray BA-88A) en Python y SQLite.
+- **POS Web Laspizzas (https://laspizzas.migzam.com/)** y **PerfumesApp**: Puntos de venta e inventario mobile-first.
+- **SSO Salud Ocupacional (https://ssobq.com)**: Sitio institucional activo por más de 5 años en producción.
+
+## Stack Tecnológico
+- **Frontend & UI/UX:** TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS v4, Bootstrap 5, Vite, PWA, Chart.js.
+- **Backend & APIs:** Node.js, Hono, Express, PHP 8, Laravel 11, Socket.IO, REST API, Python, API Serial, Java, Kotlin.
+- **Cloud & Bases de Datos:** Cloudflare Workers, Cloudflare D1, Cloudflare R2, PostgreSQL, MySQL 8, SQLite, Vitest, Git.
+- **Infraestructura & Redes:** GNU/Linux, Windows Server, Apache, Nginx, LAN/WAN, VLANs, seguridad y backups.
+
+## Servicios y Contacto
+- Servicios: Desarrollo de Software & SaaS a medida, Diseño y Desarrollo Web corporativo (desde $400.000 COP), Servidores & Cloud, Infraestructura de Redes, Consultoría TI y Soporte Técnico Especializado.
+- Ubicación: Residente en Antioquia, Colombia (originario de Barranquilla, con clientes activos en Barranquilla, Antioquia, toda Colombia y remoto).
+- Correo: miguel@migzam.com
+- WhatsApp / Teléfono: +57 302 841 4636
+- GitHub: https://github.com/migzam10
+- LinkedIn: https://www.linkedin.com/in/miguel-zambrano-zabala-594a6919b/
+- X: https://x.com/migzam10
